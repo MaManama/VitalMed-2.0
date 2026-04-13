@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 40 42% 97%;
+  --foreground: 155 18% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 155 18% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 155 18% 12%;
+  --primary: 145 31% 24%;
+  --primary-foreground: 45 50% 98%;
+  --secondary: 36 40% 92%;
+  --secondary-foreground: 155 18% 18%;
+  --muted: 38 26% 93%;
+  --muted-foreground: 155 10% 38%;
+  --accent: 17 64% 88%;
+  --accent-foreground: 155 18% 12%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 34 26% 84%;
+  --input: 34 26% 84%;
+  --ring: 145 31% 24%;
+  --radius: 1.5rem;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "SFMono-Regular", "Menlo", "Monaco", monospace;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(circle at top left, rgba(230, 197, 175, 0.3), transparent 24%),
+    radial-gradient(circle at 85% 12%, rgba(180, 203, 192, 0.24), transparent 20%),
+    radial-gradient(circle at bottom right, rgba(83, 134, 122, 0.12), transparent 24%),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+}
+
+.display-font {
+  font-family: var(--font-display);
+  letter-spacing: -0.04em;
+}
+
+.soft-panel {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.86), rgba(248, 243, 237, 0.9)),
+    rgba(255, 255, 255, 0.6);
+  box-shadow:
+    0 24px 60px rgba(37, 55, 43, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.olive-panel {
+  background:
+    radial-gradient(circle at top right, rgba(220, 231, 226, 0.12), transparent 28%),
+    linear-gradient(165deg, #274f39 0%, #183828 100%);
+}
+
+.section-kicker {
+  @apply text-[0.7rem] uppercase tracking-[0.35em] text-muted-foreground;
+}
+
+.editorial-grid {
+  @apply grid gap-4 lg:gap-6;
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}

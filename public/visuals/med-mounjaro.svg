@@ -1,0 +1,18 @@
+<svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="720" rx="56" fill="url(#bg)"/>
+  <ellipse cx="454" cy="624" rx="194" ry="28" fill="#D9DDD7"/>
+  <g transform="rotate(-7 432 360)">
+    <rect x="378" y="104" width="108" height="472" rx="42" fill="#FAFAF8" stroke="#D7D4CD" stroke-width="10"/>
+    <rect x="378" y="104" width="108" height="76" rx="26" fill="#7D6FB5"/>
+    <rect x="378" y="262" width="108" height="118" rx="18" fill="#F6F7F5"/>
+    <rect x="392" y="278" width="80" height="86" rx="12" fill="#E6F1E6" stroke="#75A769" stroke-width="8"/>
+    <path d="M432 388V552" stroke="#CFCBC3" stroke-width="14" stroke-linecap="round"/>
+    <rect x="406" y="552" width="52" height="72" rx="18" fill="#F2F3F0" stroke="#D7D4CD" stroke-width="8"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECF5F2"/>
+      <stop offset="1" stop-color="#F7F0E8"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,23 @@
+<svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="720" rx="56" fill="url(#bg)"/>
+  <ellipse cx="334" cy="598" rx="136" ry="26" fill="#D7DED8"/>
+  <ellipse cx="574" cy="588" rx="136" ry="24" fill="#D7DED8"/>
+  <g transform="rotate(-24 320 346)">
+    <rect x="286" y="120" width="68" height="420" rx="34" fill="#FAFAF8" stroke="#D7D4CD" stroke-width="8"/>
+    <rect x="286" y="120" width="68" height="64" rx="22" fill="#3E5F8A"/>
+    <rect x="286" y="428" width="68" height="96" rx="14" fill="#3E8ED0"/>
+    <rect x="304" y="210" width="32" height="126" rx="16" fill="#EEF1F0" stroke="#D7D4CD"/>
+  </g>
+  <g transform="rotate(22 580 328)">
+    <rect x="546" y="104" width="68" height="432" rx="34" fill="#FAFAF8" stroke="#D7D4CD" stroke-width="8"/>
+    <rect x="546" y="104" width="68" height="64" rx="22" fill="#37547A"/>
+    <rect x="546" y="412" width="68" height="108" rx="14" fill="#74B0DE"/>
+    <rect x="564" y="196" width="32" height="126" rx="16" fill="#EEF1F0" stroke="#D7D4CD"/>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECF4F3"/>
+      <stop offset="1" stop-color="#F8F3EE"/>
+    </linearGradient>
+  </defs>
+</svg>
